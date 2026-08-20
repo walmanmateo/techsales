@@ -1,4 +1,4 @@
-const API = ''; // Cambiar a 'https://tu-app.up.railway.app' cuando se despliegue
+const API = 'https://techsales-production.up.railway.app';
 let ventaItems = [];
 let charts = {};
 let currentUser = null;
