@@ -13,6 +13,8 @@ app.use(cors({
   origin: [
     'https://ventas.solucioneswarman.com',
     'https://www.ventas.solucioneswarman.com',
+    'https://venta.solucioneswarman.com',
+    'https://www.venta.solucioneswarman.com',
     'http://localhost:3000'
   ]
 }));
